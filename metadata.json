@@ -1,0 +1,5 @@
+{
+  "name": "ShoreClean",
+  "description": "Gamified beach cleaning app with geofencing, AI photo validation, and EcoToken rewards.",
+  "requestFramePermissions": ["camera", "geolocation"]
+}
